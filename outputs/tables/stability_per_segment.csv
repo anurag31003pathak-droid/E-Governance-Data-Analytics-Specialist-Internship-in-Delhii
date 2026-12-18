@@ -1,0 +1,9 @@
+model,period_1_segment,p1_entities,retained_entities,migrated_out_entities,retention_pct,migration_pct
+K-Means Behavioral Clustering,Surging SLA-Strained Queues,141,125,16,88.65,11.35
+K-Means Behavioral Clustering,Counter-Reliant Moderate Queues,196,171,25,87.24,12.76
+K-Means Behavioral Clustering,High-Volume Digital Performers,257,221,36,85.99,14.01
+RFM-Style Rule Segmentation,Core High-Demand Leaders,163,137,26,84.05,15.95
+RFM-Style Rule Segmentation,Low-Volume Statutory Services,175,124,51,70.86,29.14
+RFM-Style Rule Segmentation,At-Risk / Cooling Volume,119,83,36,69.75,30.25
+RFM-Style Rule Segmentation,Surging / Emerging Services,99,44,55,44.44,55.56
+RFM-Style Rule Segmentation,Steady Backbone Services,38,10,28,26.32,73.68

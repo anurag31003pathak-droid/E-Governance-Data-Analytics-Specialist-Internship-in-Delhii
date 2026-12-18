@@ -1,0 +1,59 @@
+project:
+  name: "Citizen Service Segmentation Study"
+  subtitle: "Data-Driven Strategies for Improving E-Governance Service Delivery"
+  organization: "Delhi Municipal Corporation IT Cell (Simulated)"
+  program: "YuvaIntern – E-Governance Data Analytics Specialist Internship"
+  random_seed: 42
+  reference_date: "2025-12-31"
+  start_date: "2024-01-01"
+  end_date: "2025-12-31"
+  period_1_start: "2024-01-01"
+  period_1_end: "2024-12-31"
+  period_2_start: "2025-01-01"
+  period_2_end: "2025-12-31"
+
+data:
+  n_records: 800000
+  raw_path: "data/raw/citizen_service_requests_raw.parquet"
+  raw_sample_csv_path: "data/raw/citizen_service_requests_sample.csv"
+  clean_path: "data/processed/citizen_service_requests_clean.parquet"
+  quarantine_path: "data/processed/quarantined_invalid_records.parquet"
+  entity_features_path: "data/processed/entity_features.parquet"
+  entity_features_p1_path: "data/processed/entity_features_period1.parquet"
+  entity_features_p2_path: "data/processed/entity_features_period2.parquet"
+
+cleaning:
+  max_valid_tat_days: 365
+  winsorize_upper_quantile: 0.99
+  canonical_statuses:
+    - "Closed"
+    - "Pending"
+    - "Open"
+    - "Rejected"
+    - "Cancelled"
+
+features:
+  entity_grain: ["office_code", "service_type"]
+  min_requests_per_entity: 20
+
+rfm:
+  n_quantiles: 5
+  weights:
+    recency: 0.25
+    frequency: 0.40
+    value: 0.35
+
+clustering:
+  candidate_k_range: [2, 3, 4, 5, 6, 7, 8]
+  correlation_threshold: 0.85
+  min_cluster_share: 0.05
+  n_init: 20
+  max_iter: 500
+  pca_components: 2
+
+outputs:
+  charts_dir: "outputs/charts"
+  tables_dir: "outputs/tables"
+  reports_dir: "outputs/reports"
+  models_dir: "models"
+  docs_dir: "docs"

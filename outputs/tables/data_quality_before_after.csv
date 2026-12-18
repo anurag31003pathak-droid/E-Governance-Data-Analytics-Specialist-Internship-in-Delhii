@@ -1,0 +1,9 @@
+metric,before,after
+Total Records,800000,786031
+Duplicate request_id Records,12000,0
+Legacy Office Codes,30287,0
+Invalid / Negative TAT Records,2824,0
+Unstandardized Status Categories,22,5
+District Distinct Names,44,11
+Application Channel Distinct Names,16,4
+Quarantined Invalid Records,0,1969

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Large generated datasets & binaries (regenerate via scripts/run_full_pipeline.py)
+data/raw/*.parquet
+data/raw/*.csv
+data/processed/*.parquet
+!data/raw/citizen_service_requests_sample.csv
+models/*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.pytest_cache/

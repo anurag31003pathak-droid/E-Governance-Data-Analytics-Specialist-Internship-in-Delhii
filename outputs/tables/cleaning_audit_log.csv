@@ -1,0 +1,9 @@
+step_order,operation,rows_before,rows_affected,rows_after,rule
+1,Remove duplicate request_id records,800000,12000,788000,Keep first occurrence of request_id
+2,Parse mixed date formats & filter invalid/future request_date,788000,1182,786818,Parse YYYY-MM-DD and DD/MM/YYYY; require 2024-01-01 <= request_date <= 2025-12-31
+3,Standardize district & service_type; quarantine missing metadata,786818,787,786031,Canonicalize casing/whitespace; require valid Delhi district & service_type
+4,Crosswalk legacy office codes to current standardized office codes,786031,29783,786031,Apply LEGACY_OFFICE_CODE_MAP for MCD-OLD-01..05
+5,Standardize application_channel categorical values,786031,47345,786031,"Map variants to Web Portal, Mobile App, CSC / Facilitation Center, Zonal Counter"
+6,Invalidate negative turnaround dates (closure_date < request_date),786031,2776,786031,Nullify closure_date where closure_date < request_date; do not fabricate TAT
+7,Standardize service_status with strict closure-date business rules,786031,9152,786031,Map 5 canonical statuses; keep missing-closure-date Open/Pending unresolved; flag Closed without date
+8,Calculate valid turnaround time & winsorize per-service 99th percentile outliers,786031,6900,786031,Compute TAT only with valid closure_date; cap > p99 per service

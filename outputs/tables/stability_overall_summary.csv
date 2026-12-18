@@ -1,0 +1,3 @@
+model,total_entities,retained_entities,migrated_entities,retention_pct,migration_pct,most_stable_segment,most_unstable_segment
+K-Means Behavioral Clustering,594,517,77,87.04,12.96,Surging SLA-Strained Queues,High-Volume Digital Performers
+RFM-Style Rule Segmentation,594,398,196,67.0,33.0,Core High-Demand Leaders,Steady Backbone Services

@@ -1,0 +1,10 @@
+kmeans_seg_p1,kmeans_seg_p2,entity_count,avg_volume_delta_pct,avg_sla_breach_delta,top_district,top_department
+High-Volume Digital Performers,High-Volume Digital Performers,221,17.156651583710406,-0.022968778280542987,South Delhi,Citizen Certificates & Welfare
+Counter-Reliant Moderate Queues,Counter-Reliant Moderate Queues,171,20.431461988304093,0.030196491228070173,North East Delhi,Town Planning & Building
+Surging SLA-Strained Queues,Surging SLA-Strained Queues,125,12.71536,0.0171,South East Delhi,Engineering & Infrastructure
+High-Volume Digital Performers,Counter-Reliant Moderate Queues,24,19.46375,0.06641666666666667,Shahdara,Citizen Certificates & Welfare
+Counter-Reliant Moderate Queues,Surging SLA-Strained Queues,19,15.018421052631581,0.024589473684210526,New Delhi,Engineering & Infrastructure
+High-Volume Digital Performers,Surging SLA-Strained Queues,12,13.390833333333333,0.007750000000000001,South Delhi,Citizen Certificates & Welfare
+Surging SLA-Strained Queues,High-Volume Digital Performers,12,11.416666666666666,-0.010233333333333336,North West Delhi,Civic Health & Sanitation
+Counter-Reliant Moderate Queues,High-Volume Digital Performers,6,41.63166666666667,-0.10536666666666666,East Delhi,Revenue & Property Tax
+Surging SLA-Strained Queues,Counter-Reliant Moderate Queues,4,9.254999999999999,0.027425,East Delhi,Engineering & Infrastructure

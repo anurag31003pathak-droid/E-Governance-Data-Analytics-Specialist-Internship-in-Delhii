@@ -1,0 +1,28 @@
+{
+  "selected_features": [
+    "frequency",
+    "sla_breach_rate",
+    "grievance_rate",
+    "digital_channel_share",
+    "request_growth_rate",
+    "seasonal_demand_cv"
+  ],
+  "log_cols": [
+    "frequency",
+    "operational_value",
+    "tat_to_sla_ratio",
+    "pending_request_rate",
+    "service_completion_rate",
+    "grievance_rate"
+  ],
+  "best_k": 3,
+  "cluster_name_map": {
+    "0": "Surging SLA-Strained Queues",
+    "1": "High-Volume Digital Performers",
+    "2": "Counter-Reliant Moderate Queues"
+  },
+  "pca_explained_variance_ratio": [
+    0.4037,
+    0.2476
+  ]
+}

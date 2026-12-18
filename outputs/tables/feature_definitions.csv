@@ -1,0 +1,20 @@
+feature,type,definition
+entity_id,identifier,Unique Office x Service Delivery Unit key (office_code__service_type)
+recency_days,RFM-Recency,Calendar days between reference_date and latest request_date
+mean_recency_days,RFM-Recency,Mean age (days) of requests relative to reference_date; lower indicates more recent demand surge
+recent_90d_share,RFM-Recency,Proportion of requests received in the final 90 days of the observation window
+frequency,RFM-Frequency,Total number of valid service requests handled by the entity
+operational_value,RFM-Value,"Non-monetary operational value proxy: sum(service_value_weight) across all requests (Critical=4, High=3, Medium=2, Standard=1)"
+monthly_demand,Demand,Average monthly request volume across the observation window
+request_growth_rate,Demand,Annualized monthly OLS demand trend slope normalized by mean monthly volume (12 * slope / mean)
+seasonal_demand_cv,Seasonality,Coefficient of variation of quarterly request counts (std / mean)
+peak_quarter_share,Seasonality,Share of total requests occurring in the entity's highest-demand quarter
+avg_turnaround_time,Efficiency,Mean winsorized turnaround time (days) among resolved requests with valid closure dates
+median_turnaround_time,Efficiency,Median winsorized turnaround time (days) among resolved requests
+tat_to_sla_ratio,Efficiency,Ratio of avg_turnaround_time to statutory sla_days (normalized delay intensity)
+sla_breach_rate,Compliance,Share of requests exceeding statutory sla_days (resolved TAT > SLA or open age > SLA)
+grievance_rate,Citizen Friction,Share of requests that generated a citizen grievance escalation
+grievance_closure_rate,Citizen Friction,Share of lodged grievances successfully closed (1.0 when zero grievances exist)
+pending_request_rate,Backlog,Share of requests remaining in Open or Pending status at period end
+service_completion_rate,Throughput,Share of requests in Closed status
+digital_channel_share,Channel Mix,Share of requests submitted via Web Portal or Mobile App

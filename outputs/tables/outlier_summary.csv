@@ -1,0 +1,19 @@
+service_type,valid_tat_count,p99_threshold_days,max_raw_days,winsorized_count,winsorized_pct
+Sanitation & Waste Complaint,84329,11.0,409.6,840,0.996
+Birth & Death Certificate,82807,20.4,409.5,821,0.991
+Property Tax Assessment,71752,42.4,406.5,717,0.999
+Streetlight & Electrical Repair,61047,19.7,410.0,607,0.994
+Drainage & Desilting Request,45833,36.47,409.8,459,1.001
+Vector Control & Fogging,41605,19.9,408.6,417,1.002
+General Trade License,41302,56.4,402.4,413,1.0
+Road Pothole & Patchwork,40878,51.3,406.4,408,0.998
+Senior Citizen & Disability Welfare,34591,49.21,409.6,346,1.0
+Property Mutation Request,29986,110.66,409.1,300,1.0
+Encroachment & Demolition Report,24332,82.71,399.8,244,1.003
+Community Hall & Park Booking,23597,8.6,409.1,233,0.987
+Health & Factory License,21587,85.3,409.1,214,0.991
+Building Plan Approval,21263,186.05,408.1,213,1.002
+Tax Exemption & Rebate,19256,67.75,408.7,193,1.002
+Food Hygiene Inspection,17540,54.78,408.6,176,1.003
+Completion & Occupancy Certificate,16453,129.24,406.9,165,1.003
+Outdoor Advertisement Permit,13302,62.0,405.3,134,1.007

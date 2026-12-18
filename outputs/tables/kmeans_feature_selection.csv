@@ -1,0 +1,13 @@
+feature,raw_skewness,log1p_applied,status
+frequency,1.51,True,Selected
+operational_value,1.465,True,Dropped (|r|=0.944 >= 0.85 with higher-priority frequency)
+mean_recency_days,-0.365,False,Dropped (|r|=1.000 >= 0.85 with higher-priority request_growth_rate)
+request_growth_rate,0.368,False,Selected
+seasonal_demand_cv,-0.313,False,Selected
+tat_to_sla_ratio,0.951,True,Dropped (|r|=0.987 >= 0.85 with higher-priority sla_breach_rate)
+sla_breach_rate,0.451,False,Selected
+pending_request_rate,1.153,True,Dropped (|r|=0.882 >= 0.85 with higher-priority grievance_rate)
+service_completion_rate,-1.133,True,Dropped (|r|=0.867 >= 0.85 with higher-priority grievance_rate)
+grievance_rate,1.023,True,Selected
+grievance_closure_rate,-0.302,False,Dropped (|r|=0.912 >= 0.85 with higher-priority digital_channel_share)
+digital_channel_share,-0.243,False,Selected
