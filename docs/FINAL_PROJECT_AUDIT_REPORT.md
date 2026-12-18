@@ -34,7 +34,7 @@
 | **13. Word Report & PowerPoint Audit** | Reports reconciled cleanly, except Word report previously merged sections 6/7 and 12/13 and reflected pre-fix numbers. | **WARNING (Fixed)** | Regenerated `docs/project_report.docx` (22 explicit sections, 103 paragraphs, 16 tables, 12 figures) and `docs/business_presentation.pptx` (15 slides) directly from updated pipeline outputs. |
 | **14. Reproducibility & Test Suite** | Full pipeline (`run_full_pipeline.py`), all 8 notebooks (`nbconvert --execute`), and `9/9` `pytest` tests executed cleanly after final fixes. | **PASS** | Pipeline runtime: ~19s; 8/8 notebooks executed with exit 0; `pytest -v`: `9 passed in 7.58s`. |
 | **15. YuvaIntern Submission Readiness** | `YUVAINTERN_SUBMISSION_DESCRIPTION.txt` verified at 453 words (>200 words), consistent with report & repo, with synthetic disclosure and limitations. | **PASS** | Ready for manual submission on YuvaIntern portal (not auto-submitted). |
-| **16. GitHub Publishing** | Remote `origin` verified (`E-Governance-Data-Analytics-Specialist-Internship-in-Delhii.git`). | **PENDING PUSH** | Updated immediately upon `git push` verification below. |
+| **16. GitHub Publishing** | Pushed `101` tracked files (`8.58 MiB`) to `https://github.com/anurag31003pathak-droid/E-Governance-Data-Analytics-Specialist-Internship-in-Delhii.git` (`main`). | **PASS** | Verified remote `refs/heads/main` via `git ls-remote origin main` (initial root commit `875fc69f60428dac54c67f2f8fdb924bd74fa745`). |
 
 ---
 
